@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <Spinner
+        android:id="@+id/spinner_crypto"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:entries="@array/cryptos" />
+
+    <Spinner
+        android:id="@+id/spinner_fiat"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:entries="@array/fiats" />
+
+    <TextView
+        android:id="@+id/text_quote"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="24sp" />
+
+    <Button
+        android:id="@+id/btn_refresh"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Обновить" />
+
+    <EditText
+        android:id="@+id/edit_interval"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Время таймера в секундах"
+        android:inputType="number" />
+
+    <Button
+        android:id="@+id/btn_start"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Запустить таймер" />
+
+    <Button
+        android:id="@+id/btn_stop"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Остановить таймер" />
+
+    <ListView
+        android:id="@+id/list_history"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+</LinearLayout>

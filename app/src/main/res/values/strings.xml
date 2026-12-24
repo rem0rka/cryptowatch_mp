@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">CryptoWatch</string>
+
+    <string-array name="cryptos">
+        <item>BTC</item>
+        <item>ETH</item>
+        <item>SOL</item>
+        <item>DOGE</item>
+    </string-array>
+    <string-array name="fiats">
+        <item>USD</item>
+        <item>EUR</item>
+        <item>JPY</item>
+        <item>RUB</item>
+    </string-array>
+</resources>
